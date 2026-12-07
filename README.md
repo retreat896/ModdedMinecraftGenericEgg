@@ -24,15 +24,15 @@ Minecraft, Forge, Fabric, NeoForge, CurseForge, Modrinth, or modpack content.
 
 - Pelican Panel
 - A modpack-manager plugin that installs the modpack files
-- Java 21 (the image included in this egg)
+- A compatible Pelican Java yolk (Java 8, 11, 16, 17, 18, 21, or 25)
 - A supported launch script or the configured server JAR
 
 ## Installation
 
 1. In Pelican, open the egg import workflow.
 2. Import the egg using the
-   [raw GitHub URL](https://raw.githubusercontent.com/retreat896/ModdedMinecraftGenericEgg/main/egg-modded-minecraft-generic.yaml)
-   or upload `egg-modded-minecraft-generic.yaml`.
+   [raw GitHub URL](https://raw.githubusercontent.com/retreat896/ModdedMinecraftGenericEgg/main/egg-modded-minecraft-generic.json)
+   or upload `egg-modded-minecraft-generic.json`.
 3. Create or reinstall a server with the egg after the modpack-manager plugin
    has prepared the modpack.
 4. Select the startup command matching the server memory allocation.
@@ -55,7 +55,8 @@ If none is present, startup stops with a clear entrypoint error.
 
 ## Repository files
 
-- `egg-modded-minecraft-generic.yaml` - importable Pelican egg
+- `egg-modded-minecraft-generic.json` - canonical Pelican egg import
+- `egg-modded-minecraft-generic.yaml` - YAML compatibility export
 - `unix_args_under12.txt` - source JVM flags for allocations below 12GB
 - `unix_args_12plus.txt` - source JVM flags for allocations of 12GB or more
 - `icon.png` - egg icon

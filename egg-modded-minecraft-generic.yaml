@@ -1,18 +1,24 @@
 _comment: 'DO NOT EDIT: FILE GENERATED AUTOMATICALLY BY PANEL'
 meta:
   version: PLCN_v3
-  update_url: https://raw.githubusercontent.com/retreat896/ModdedMinecraftGenericEgg/main/egg-modded-minecraft-generic.yaml
+  update_url: https://raw.githubusercontent.com/retreat896/ModdedMinecraftGenericEgg/main/egg-modded-minecraft-generic.json
 exported_at: '2026-12-07T15:41:51+00:00'
 name: 'Modded Minecraft Generic'
 author: Retreat896
 uuid: 576c49ae-7f1d-4495-83a1-07bb06e2a06e
 description: Generic launcher for modpack-manager-installed Minecraft servers.
 icon: https://raw.githubusercontent.com/retreat896/ModdedMinecraftGenericEgg/main/icon.png
-tags: {  }
-features: {  }
+tags: [  ]
+features: [  ]
 docker_images:
+  'Java 8': 'ghcr.io/pelican-eggs/yolks:java_8'
+  'Java 11': 'ghcr.io/pelican-eggs/yolks:java_11'
+  'Java 16': 'ghcr.io/pelican-eggs/yolks:java_16'
+  'Java 17': 'ghcr.io/pelican-eggs/yolks:java_17'
+  'Java 18': 'ghcr.io/pelican-eggs/yolks:java_18'
   'Java 21': 'ghcr.io/pelican-eggs/yolks:java_21'
-file_denylist: {  }
+  'Java 25': 'ghcr.io/pelican-eggs/yolks:java_25'
+file_denylist: [  ]
 startup_commands:
   2GB: >-
     bash -ceu 'profile=unix_args_under12.txt; memory=2G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
@@ -121,12 +127,15 @@ scripts:
     container: 'ghcr.io/pelican-eggs/installers:debian'
     entrypoint: bash
 variables:
-  server_jarfile:
+  -
     name: Server Jar File
     description: JAR used when no supported launch script is present.
     env_variable: SERVER_JARFILE
     default_value: server.jar
     user_viewable: true
     user_editable: true
-    rules: 'required|string|max:255'
-    field_type: text
+    rules:
+      - required
+      - string
+      - 'max:255'
+    sort: null
