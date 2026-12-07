@@ -30,7 +30,9 @@ Minecraft, Forge, Fabric, NeoForge, CurseForge, Modrinth, or modpack content.
 ## Installation
 
 1. In Pelican, open the egg import workflow.
-2. Import `egg-modded-minecraft-generic.yaml`.
+2. Import the egg using the
+   [raw GitHub URL](https://raw.githubusercontent.com/retreat896/ModdedMinecraftGenericEgg/main/egg-modded-minecraft-generic.yaml)
+   or upload `egg-modded-minecraft-generic.yaml`.
 3. Create or reinstall a server with the egg after the modpack-manager plugin
    has prepared the modpack.
 4. Select the startup command matching the server memory allocation.
