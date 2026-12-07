@@ -39,8 +39,8 @@
       "server.properties": {
         "parser": "properties",
         "find": {
-          "server-ip": "0.0.0.0",
-          "enable-query": "true",
+          "server-ip": "{{server.environment.SERVER_BIND_IP}}",
+          "enable-query": "{{server.environment.ENABLE_QUERY}}",
           "server-port": "{{server.allocations.default.port}}",
           "query.port": "{{server.allocations.default.port}}"
         }
@@ -75,6 +75,34 @@
         "required",
         "string",
         "max:255"
+      ],
+      "sort": null
+    },
+    {
+      "name": "Server Bind IP",
+      "description": "IP written to server.properties. Use 0.0.0.0 to listen on all interfaces.",
+      "env_variable": "SERVER_BIND_IP",
+      "default_value": "0.0.0.0",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": [
+        "required",
+        "string",
+        "max:45"
+      ],
+      "sort": null
+    },
+    {
+      "name": "Enable Query",
+      "description": "Sets enable-query in server.properties.",
+      "env_variable": "ENABLE_QUERY",
+      "default_value": "true",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": [
+        "required",
+        "string",
+        "in:true,false"
       ],
       "sort": null
     }

@@ -14,7 +14,8 @@ Minecraft, Forge, Fabric, NeoForge, CurseForge, Modrinth, or modpack content.
   profiles during reinstall.
 - Uses the under-12GB JVM profile for 2GB-10GB and the 12GB+ profile for
   12GB-20GB.
-- Sets `server-ip=0.0.0.0`, enables query, and overwrites the server and query
+- Exposes `SERVER_BIND_IP` (default `0.0.0.0`) and `ENABLE_QUERY` (default
+  `true`) as editable server variables, while overwriting the server and query
   ports with the Pelican allocation.
 - Recreates `eula.txt` with `eula=true` during reinstall.
 - Leaves plugin-managed worlds, mods, configs, and other modpack content
