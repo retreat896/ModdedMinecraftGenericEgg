@@ -145,6 +145,12 @@ scripts:
 
           echo "Running local loader installer: $installer"
           java -jar "$installer" ${LOADER_INSTALLER_ARGS:---installServer}
+
+          installer_name="${installer##*/}"
+          if [[ "${installer_name,,}" = *quilt* ]] && [ -d server ]; then
+            find server -mindepth 1 -maxdepth 1 -exec mv -t . -- {} +
+            rmdir server
+          fi
         else
           echo "No local loader installer found; continuing."
         fi
