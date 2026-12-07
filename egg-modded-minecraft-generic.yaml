@@ -66,10 +66,10 @@ scripts:
       cd /mnt/server
 
       cat > unix_args_under12.txt <<'JVM_ARGS_UNDER_12'
+      -XX:+UnlockExperimentalVMOptions
       -XX:+UseG1GC 
       -XX:+ParallelRefProcEnabled 
       -XX:MaxGCPauseMillis=200 
-      -XX:+UnlockExperimentalVMOptions 
       -XX:+DisableExplicitGC
       -XX:+AlwaysPreTouch
       -XX:G1NewSizePercent=30
@@ -89,6 +89,7 @@ scripts:
       JVM_ARGS_UNDER_12
 
       cat > unix_args_12plus.txt <<'JVM_ARGS_12_PLUS'
+      -XX:+UnlockExperimentalVMOptions
       -XX:G1NewSizePercent=40
       -XX:G1MaxNewSizePercent=50
       -XX:G1HeapRegionSize=16M
@@ -97,7 +98,6 @@ scripts:
       -XX:+UseG1GC 
       -XX:+ParallelRefProcEnabled 
       -XX:MaxGCPauseMillis=200 
-      -XX:+UnlockExperimentalVMOptions 
       -XX:+DisableExplicitGC
       -XX:+AlwaysPreTouch
       -XX:G1NewSizePercent=30
