@@ -1,0 +1,59 @@
+# Generic Modded Minecraft Pelican Egg
+
+A generic Pelican/Pterodactyl egg for running a modpack that has already been
+installed by a modpack-manager plugin. The egg intentionally does not download
+Minecraft, Forge, Fabric, NeoForge, CurseForge, Modrinth, or modpack content.
+
+## Features
+
+- Automatically launches `start.sh`, `run.sh`, `launch.sh`, or `launcher.sh`.
+- Falls back to a configurable `SERVER_JARFILE` value (`server.jar` by default).
+- Provides 2GB, 4GB, 6GB, 8GB, 10GB, 12GB, 14GB, 16GB, 18GB, and 20GB startup
+  commands.
+- Installs separate `unix_args_under12.txt` and `unix_args_12plus.txt` JVM
+  profiles during reinstall.
+- Uses the under-12GB JVM profile for 2GB-10GB and the 12GB+ profile for
+  12GB-20GB.
+- Sets `server-ip=0.0.0.0`, enables query, and overwrites the server and query
+  ports with the Pelican allocation.
+- Recreates `eula.txt` with `eula=true` during reinstall.
+- Leaves plugin-managed worlds, mods, configs, and other modpack content
+  untouched.
+
+## Requirements
+
+- Pelican Panel
+- A modpack-manager plugin that installs the modpack files
+- Java 21 (the image included in this egg)
+- A supported launch script or the configured server JAR
+
+## Installation
+
+1. In Pelican, open the egg import workflow.
+2. Import `egg-modded-minecraft-generic.yaml`.
+3. Create or reinstall a server with the egg after the modpack-manager plugin
+   has prepared the modpack.
+4. Select the startup command matching the server memory allocation.
+
+The reinstall script is safe to rerun. It overwrites the two JVM argument
+profiles and `eula.txt`, while Pelican's configuration parser manages
+`server.properties`.
+
+## Launch detection
+
+The startup command checks these entrypoints in order:
+
+1. `start.sh`
+2. `run.sh`
+3. `launch.sh`
+4. `launcher.sh`
+5. `SERVER_JARFILE`
+
+If none is present, startup stops with a clear entrypoint error.
+
+## Repository files
+
+- `egg-modded-minecraft-generic.yaml` - importable Pelican egg
+- `unix_args_under12.txt` - source JVM flags for allocations below 12GB
+- `unix_args_12plus.txt` - source JVM flags for allocations of 12GB or more
+- `icon.png` - egg icon

@@ -1,0 +1,132 @@
+_comment: 'DO NOT EDIT: FILE GENERATED AUTOMATICALLY BY PANEL'
+meta:
+  version: PLCN_v3
+  update_url: null
+exported_at: '2026-12-07T15:41:51+00:00'
+name: 'Modded Minecraft Generic'
+author: Retreat896
+uuid: 576c49ae-7f1d-4495-83a1-07bb06e2a06e
+description: null
+icon: null
+tags: {  }
+features: {  }
+docker_images:
+  'Java 21': 'ghcr.io/pelican-eggs/yolks:java_21'
+file_denylist: {  }
+startup_commands:
+  2GB: >-
+    bash -ceu 'profile=unix_args_under12.txt; memory=2G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  4GB: >-
+    bash -ceu 'profile=unix_args_under12.txt; memory=4G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  6GB: >-
+    bash -ceu 'profile=unix_args_under12.txt; memory=6G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  8GB: >-
+    bash -ceu 'profile=unix_args_under12.txt; memory=8G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  10GB: >-
+    bash -ceu 'profile=unix_args_under12.txt; memory=10G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  12GB: >-
+    bash -ceu 'profile=unix_args_12plus.txt; memory=12G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  14GB: >-
+    bash -ceu 'profile=unix_args_12plus.txt; memory=14G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  16GB: >-
+    bash -ceu 'profile=unix_args_12plus.txt; memory=16G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  18GB: >-
+    bash -ceu 'profile=unix_args_12plus.txt; memory=18G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+  20GB: >-
+    bash -ceu 'profile=unix_args_12plus.txt; memory=20G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+config:
+  files:
+    server.properties:
+      parser: properties
+      find:
+        server-ip: 0.0.0.0
+        enable-query: 'true'
+        server-port: '{{server.allocations.default.port}}'
+        query.port: '{{server.allocations.default.port}}'
+    eula.txt:
+      parser: properties
+      find:
+        eula: 'true'
+  startup: {  }
+  logs: {  }
+  stop: stop
+scripts:
+  installation:
+    script: |-
+      #!/bin/bash
+      set -eu
+
+      cd /mnt/server
+
+      cat > unix_args_under12.txt <<'JVM_ARGS_UNDER_12'
+      -XX:+UseG1GC 
+      -XX:+ParallelRefProcEnabled 
+      -XX:MaxGCPauseMillis=200 
+      -XX:+UnlockExperimentalVMOptions 
+      -XX:+DisableExplicitGC
+      -XX:+AlwaysPreTouch
+      -XX:G1NewSizePercent=30
+      -XX:G1MaxNewSizePercent=40
+      -XX:G1HeapRegionSize=8M
+      -XX:G1ReservePercent=20
+      -XX:G1HeapWastePercent=5
+      -XX:G1MixedGCCountTarget=4
+      -XX:InitiatingHeapOccupancyPercent=15
+      -XX:G1MixedGCLiveThresholdPercent=90
+      -XX:G1RSetUpdatingPauseTimePercent=5
+      -XX:SurvivorRatio=32
+      -XX:+PerfDisableSharedMem
+      -XX:MaxTenuringThreshold=1
+      -Dusing.aikars.flags=https://mcflags.emc.gs
+      -Daikars.new.flags=true
+      JVM_ARGS_UNDER_12
+
+      cat > unix_args_12plus.txt <<'JVM_ARGS_12_PLUS'
+      -XX:G1NewSizePercent=40
+      -XX:G1MaxNewSizePercent=50
+      -XX:G1HeapRegionSize=16M
+      -XX:G1ReservePercent=15
+      -XX:InitiatingHeapOccupancyPercent=20
+      -XX:+UseG1GC 
+      -XX:+ParallelRefProcEnabled 
+      -XX:MaxGCPauseMillis=200 
+      -XX:+UnlockExperimentalVMOptions 
+      -XX:+DisableExplicitGC
+      -XX:+AlwaysPreTouch
+      -XX:G1NewSizePercent=30
+      -XX:G1MaxNewSizePercent=40
+      -XX:G1HeapRegionSize=8M
+      -XX:G1ReservePercent=20
+      -XX:G1HeapWastePercent=5
+      -XX:G1MixedGCCountTarget=4
+      -XX:InitiatingHeapOccupancyPercent=15
+      -XX:G1MixedGCLiveThresholdPercent=90
+      -XX:G1RSetUpdatingPauseTimePercent=5
+      -XX:SurvivorRatio=32
+      -XX:+PerfDisableSharedMem
+      -XX:MaxTenuringThreshold=1
+      -Dusing.aikars.flags=https://mcflags.emc.gs
+      -Daikars.new.flags=true
+      JVM_ARGS_12_PLUS
+
+      for script in start.sh run.sh launch.sh launcher.sh; do
+        if [ -f "$script" ]; then
+          chmod +x "$script"
+        fi
+      done
+
+      cat > eula.txt <<'EULA'
+      eula=true
+      EULA
+    container: 'ghcr.io/pelican-eggs/installers:debian'
+    entrypoint: bash
+variables:
+  server_jarfile:
+    name: Server Jar File
+    description: JAR used when no supported launch script is present.
+    env_variable: SERVER_JARFILE
+    default_value: server.jar
+    user_viewable: true
+    user_editable: true
+    rules: 'required|string|max:255'
+    field_type: text
