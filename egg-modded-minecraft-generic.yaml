@@ -21,25 +21,25 @@ docker_images:
 file_denylist: [  ]
 startup_commands:
   2GB: >-
-    bash -ceu 'profile=unix_args_under12.txt; memory=2G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_under12.txt 2G
   4GB: >-
-    bash -ceu 'profile=unix_args_under12.txt; memory=4G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_under12.txt 4G
   6GB: >-
-    bash -ceu 'profile=unix_args_under12.txt; memory=6G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_under12.txt 6G
   8GB: >-
-    bash -ceu 'profile=unix_args_under12.txt; memory=8G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_under12.txt 8G
   10GB: >-
-    bash -ceu 'profile=unix_args_under12.txt; memory=10G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_under12.txt 10G
   12GB: >-
-    bash -ceu 'profile=unix_args_12plus.txt; memory=12G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_12plus.txt 12G
   14GB: >-
-    bash -ceu 'profile=unix_args_12plus.txt; memory=14G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_12plus.txt 14G
   16GB: >-
-    bash -ceu 'profile=unix_args_12plus.txt; memory=16G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_12plus.txt 16G
   18GB: >-
-    bash -ceu 'profile=unix_args_12plus.txt; memory=18G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_12plus.txt 18G
   20GB: >-
-    bash -ceu 'profile=unix_args_12plus.txt; memory=20G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f "$script" ]; then chmod +x "$script"; export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"; exec bash "$script"; fi; done; if [ -f "{{SERVER_JARFILE}}" ]; then exec java -Xms$memory -Xmx$memory $(<"$profile") -jar "{{SERVER_JARFILE}}" nogui; fi; echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}." >&2; exit 1'
+    bash .pelican-launch.sh unix_args_12plus.txt 20G
 config:
   files:
     server.properties:
@@ -53,7 +53,8 @@ config:
       parser: properties
       find:
         eula: 'true'
-  startup: {  }
+  startup:
+    done: 'Done ('
   logs: {  }
   stop: stop
 scripts:
@@ -124,6 +125,108 @@ scripts:
       cat > eula.txt <<'EULA'
       eula=true
       EULA
+
+      if [ "${RUN_LOADER_INSTALLER:-true}" = "true" ]; then
+        installer="${LOADER_INSTALLER_JAR:-auto}"
+        if [ "$installer" = "auto" ]; then
+          installer="$(find . -maxdepth 3 -type f \
+            -iname '*installer*.jar' \
+            -not -path './libraries/*' \
+            -not -path './mods/*' \
+            -not -path './plugins/*' \
+            -print -quit)"
+        fi
+
+        if [ -n "$installer" ] && [ -f "$installer" ]; then
+          if ! command -v java >/dev/null 2>&1; then
+            apt-get update
+            apt-get install -y --no-install-recommends openjdk-17-jre-headless
+          fi
+
+          echo "Running local loader installer: $installer"
+          java -jar "$installer" ${LOADER_INSTALLER_ARGS:---installServer}
+        else
+          echo "No local loader installer found; continuing."
+        fi
+      else
+        echo "Local loader installer disabled."
+      fi
+
+      for script in start.sh run.sh launch.sh launcher.sh install.sh installer.sh; do
+        if [ -f "$script" ]; then
+          chmod +x "$script"
+        fi
+      done
+
+      cat > .pelican-launch.sh <<'PELICAN_LAUNCH'
+      #!/bin/bash
+      set -u
+
+      profile="${1:?Missing JVM profile argument}"
+      memory="${2:?Missing memory argument}"
+      crash_file=".pelican-last-crash"
+
+      if [ ! -f "$profile" ]; then
+        echo "JVM profile $profile is missing. Reinstall the egg before startup." >&2
+        exit 2
+      fi
+
+      if [ -s "$crash_file" ]; then
+        echo "Previous crash detected: $(cat "$crash_file")" >&2
+        rm -f "$crash_file"
+        echo "Refreshing startup state."
+        sync 2>/dev/null || true
+      fi
+
+      run_server() {
+        for script in start.sh run.sh launch.sh launcher.sh; do
+          if [ -f "$script" ]; then
+            chmod +x "$script"
+            export JAVA_TOOL_OPTIONS="-Xms$memory -Xmx$memory $(<"$profile")"
+            bash "$script"
+            return $?
+          fi
+        done
+
+        if [ -f "${SERVER_JARFILE:-server.jar}" ]; then
+          java -Xms"$memory" -Xmx"$memory" $(<"$profile") -jar "${SERVER_JARFILE:-server.jar}" nogui
+          return $?
+        fi
+
+        echo "No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or ${SERVER_JARFILE:-server.jar}." >&2
+        return 127
+      }
+
+      if run_server; then
+        status=0
+      else
+        status=$?
+      fi
+
+      case "$status" in
+        0|130|143)
+          rm -f "$crash_file"
+          exit "$status"
+          ;;
+      esac
+
+      printf 'exit=%s time=%s\n' "$status" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$crash_file"
+      echo "Server crashed with status $status; refreshing state and retrying once." >&2
+      sleep 3
+      sync 2>/dev/null || true
+
+      if run_server; then
+        retry_status=0
+      else
+        retry_status=$?
+      fi
+
+      if [ "$retry_status" -eq 0 ] || [ "$retry_status" -eq 130 ] || [ "$retry_status" -eq 143 ]; then
+        rm -f "$crash_file"
+      fi
+      exit "$retry_status"
+      PELICAN_LAUNCH
+      chmod +x .pelican-launch.sh
     container: 'ghcr.io/pelican-eggs/installers:debian'
     entrypoint: bash
 variables:
@@ -162,4 +265,40 @@ variables:
       - required
       - string
       - 'in:true,false'
+    sort: null
+  -
+    name: Run Local Loader Installer
+    description: Runs an installer JAR included in the modpack during reinstall.
+    env_variable: RUN_LOADER_INSTALLER
+    default_value: 'true'
+    user_viewable: true
+    user_editable: true
+    rules:
+      - required
+      - string
+      - 'in:true,false'
+    sort: null
+  -
+    name: Loader Installer Jar
+    description: Path to the bundled installer JAR, or auto to discover one.
+    env_variable: LOADER_INSTALLER_JAR
+    default_value: auto
+    user_viewable: true
+    user_editable: true
+    rules:
+      - required
+      - string
+      - 'max:255'
+    sort: null
+  -
+    name: Loader Installer Arguments
+    description: Arguments passed to the bundled installer JAR.
+    env_variable: LOADER_INSTALLER_ARGS
+    default_value: --installServer
+    user_viewable: true
+    user_editable: true
+    rules:
+      - required
+      - string
+      - 'max:512'
     sort: null

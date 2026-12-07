@@ -23,16 +23,16 @@
   },
   "file_denylist": [],
   "startup_commands": {
-    "2GB": "bash -ceu 'profile=unix_args_under12.txt; memory=2G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "4GB": "bash -ceu 'profile=unix_args_under12.txt; memory=4G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "6GB": "bash -ceu 'profile=unix_args_under12.txt; memory=6G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "8GB": "bash -ceu 'profile=unix_args_under12.txt; memory=8G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "10GB": "bash -ceu 'profile=unix_args_under12.txt; memory=10G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "12GB": "bash -ceu 'profile=unix_args_12plus.txt; memory=12G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "14GB": "bash -ceu 'profile=unix_args_12plus.txt; memory=14G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "16GB": "bash -ceu 'profile=unix_args_12plus.txt; memory=16G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "18GB": "bash -ceu 'profile=unix_args_12plus.txt; memory=18G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'",
-    "20GB": "bash -ceu 'profile=unix_args_12plus.txt; memory=20G; for script in start.sh run.sh launch.sh launcher.sh; do if [ -f \"$script\" ]; then chmod +x \"$script\"; export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"; exec bash \"$script\"; fi; done; if [ -f \"{{SERVER_JARFILE}}\" ]; then exec java -Xms$memory -Xmx$memory $(<\"$profile\") -jar \"{{SERVER_JARFILE}}\" nogui; fi; echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or {{SERVER_JARFILE}}.\" >&2; exit 1'"
+    "2GB": "bash .pelican-launch.sh unix_args_under12.txt 2G",
+    "4GB": "bash .pelican-launch.sh unix_args_under12.txt 4G",
+    "6GB": "bash .pelican-launch.sh unix_args_under12.txt 6G",
+    "8GB": "bash .pelican-launch.sh unix_args_under12.txt 8G",
+    "10GB": "bash .pelican-launch.sh unix_args_under12.txt 10G",
+    "12GB": "bash .pelican-launch.sh unix_args_12plus.txt 12G",
+    "14GB": "bash .pelican-launch.sh unix_args_12plus.txt 14G",
+    "16GB": "bash .pelican-launch.sh unix_args_12plus.txt 16G",
+    "18GB": "bash .pelican-launch.sh unix_args_12plus.txt 18G",
+    "20GB": "bash .pelican-launch.sh unix_args_12plus.txt 20G"
   },
   "config": {
     "files": {
@@ -52,13 +52,15 @@
         }
       }
     },
-    "startup": {},
+    "startup": {
+      "done": "Done ("
+    },
     "logs": {},
     "stop": "stop"
   },
   "scripts": {
     "installation": {
-      "script": "#!/bin/bash\nset -eu\n\ncd /mnt/server\n\ncat > unix_args_under12.txt <<'JVM_ARGS_UNDER_12'\n-XX:+UseG1GC \n-XX:+ParallelRefProcEnabled \n-XX:MaxGCPauseMillis=200 \n-XX:+UnlockExperimentalVMOptions \n-XX:+DisableExplicitGC\n-XX:+AlwaysPreTouch\n-XX:G1NewSizePercent=30\n-XX:G1MaxNewSizePercent=40\n-XX:G1HeapRegionSize=8M\n-XX:G1ReservePercent=20\n-XX:G1HeapWastePercent=5\n-XX:G1MixedGCCountTarget=4\n-XX:InitiatingHeapOccupancyPercent=15\n-XX:G1MixedGCLiveThresholdPercent=90\n-XX:G1RSetUpdatingPauseTimePercent=5\n-XX:SurvivorRatio=32\n-XX:+PerfDisableSharedMem\n-XX:MaxTenuringThreshold=1\n-Dusing.aikars.flags=https://mcflags.emc.gs\n-Daikars.new.flags=true\nJVM_ARGS_UNDER_12\n\ncat > unix_args_12plus.txt <<'JVM_ARGS_12_PLUS'\n-XX:G1NewSizePercent=40\n-XX:G1MaxNewSizePercent=50\n-XX:G1HeapRegionSize=16M\n-XX:G1ReservePercent=15\n-XX:InitiatingHeapOccupancyPercent=20\n-XX:+UseG1GC \n-XX:+ParallelRefProcEnabled \n-XX:MaxGCPauseMillis=200 \n-XX:+UnlockExperimentalVMOptions \n-XX:+DisableExplicitGC\n-XX:+AlwaysPreTouch\n-XX:G1NewSizePercent=30\n-XX:G1MaxNewSizePercent=40\n-XX:G1HeapRegionSize=8M\n-XX:G1ReservePercent=20\n-XX:G1HeapWastePercent=5\n-XX:G1MixedGCCountTarget=4\n-XX:InitiatingHeapOccupancyPercent=15\n-XX:G1MixedGCLiveThresholdPercent=90\n-XX:G1RSetUpdatingPauseTimePercent=5\n-XX:SurvivorRatio=32\n-XX:+PerfDisableSharedMem\n-XX:MaxTenuringThreshold=1\n-Dusing.aikars.flags=https://mcflags.emc.gs\n-Daikars.new.flags=true\nJVM_ARGS_12_PLUS\n\nfor script in start.sh run.sh launch.sh launcher.sh; do\n  if [ -f \"$script\" ]; then\n    chmod +x \"$script\"\n  fi\ndone\n\ncat > eula.txt <<'EULA'\neula=true\nEULA",
+      "script": "#!/bin/bash\nset -eu\n\ncd /mnt/server\n\ncat > unix_args_under12.txt <<'JVM_ARGS_UNDER_12'\n-XX:+UseG1GC \n-XX:+ParallelRefProcEnabled \n-XX:MaxGCPauseMillis=200 \n-XX:+UnlockExperimentalVMOptions \n-XX:+DisableExplicitGC\n-XX:+AlwaysPreTouch\n-XX:G1NewSizePercent=30\n-XX:G1MaxNewSizePercent=40\n-XX:G1HeapRegionSize=8M\n-XX:G1ReservePercent=20\n-XX:G1HeapWastePercent=5\n-XX:G1MixedGCCountTarget=4\n-XX:InitiatingHeapOccupancyPercent=15\n-XX:G1MixedGCLiveThresholdPercent=90\n-XX:G1RSetUpdatingPauseTimePercent=5\n-XX:SurvivorRatio=32\n-XX:+PerfDisableSharedMem\n-XX:MaxTenuringThreshold=1\n-Dusing.aikars.flags=https://mcflags.emc.gs\n-Daikars.new.flags=true\nJVM_ARGS_UNDER_12\n\ncat > unix_args_12plus.txt <<'JVM_ARGS_12_PLUS'\n-XX:G1NewSizePercent=40\n-XX:G1MaxNewSizePercent=50\n-XX:G1HeapRegionSize=16M\n-XX:G1ReservePercent=15\n-XX:InitiatingHeapOccupancyPercent=20\n-XX:+UseG1GC \n-XX:+ParallelRefProcEnabled \n-XX:MaxGCPauseMillis=200 \n-XX:+UnlockExperimentalVMOptions \n-XX:+DisableExplicitGC\n-XX:+AlwaysPreTouch\n-XX:G1NewSizePercent=30\n-XX:G1MaxNewSizePercent=40\n-XX:G1HeapRegionSize=8M\n-XX:G1ReservePercent=20\n-XX:G1HeapWastePercent=5\n-XX:G1MixedGCCountTarget=4\n-XX:InitiatingHeapOccupancyPercent=15\n-XX:G1MixedGCLiveThresholdPercent=90\n-XX:G1RSetUpdatingPauseTimePercent=5\n-XX:SurvivorRatio=32\n-XX:+PerfDisableSharedMem\n-XX:MaxTenuringThreshold=1\n-Dusing.aikars.flags=https://mcflags.emc.gs\n-Daikars.new.flags=true\nJVM_ARGS_12_PLUS\n\nfor script in start.sh run.sh launch.sh launcher.sh; do\n  if [ -f \"$script\" ]; then\n    chmod +x \"$script\"\n  fi\ndone\n\ncat > eula.txt <<'EULA'\neula=true\nEULA\n\nif [ \"${RUN_LOADER_INSTALLER:-true}\" = \"true\" ]; then\n  installer=\"${LOADER_INSTALLER_JAR:-auto}\"\n  if [ \"$installer\" = \"auto\" ]; then\n    installer=\"$(find . -maxdepth 3 -type f \\\n      -iname '*installer*.jar' \\\n      -not -path './libraries/*' \\\n      -not -path './mods/*' \\\n      -not -path './plugins/*' \\\n      -print -quit)\"\n  fi\n\n  if [ -n \"$installer\" ] && [ -f \"$installer\" ]; then\n    if ! command -v java >/dev/null 2>&1; then\n      apt-get update\n      apt-get install -y --no-install-recommends openjdk-17-jre-headless\n    fi\n\n    echo \"Running local loader installer: $installer\"\n    java -jar \"$installer\" ${LOADER_INSTALLER_ARGS:---installServer}\n  else\n    echo \"No local loader installer found; continuing.\"\n  fi\nelse\n  echo \"Local loader installer disabled.\"\nfi\n\nfor script in start.sh run.sh launch.sh launcher.sh install.sh installer.sh; do\n  if [ -f \"$script\" ]; then\n    chmod +x \"$script\"\n  fi\ndone\n\ncat > .pelican-launch.sh <<'PELICAN_LAUNCH'\n#!/bin/bash\nset -u\n\nprofile=\"${1:?Missing JVM profile argument}\"\nmemory=\"${2:?Missing memory argument}\"\ncrash_file=\".pelican-last-crash\"\n\nif [ ! -f \"$profile\" ]; then\n  echo \"JVM profile $profile is missing. Reinstall the egg before startup.\" >&2\n  exit 2\nfi\n\nif [ -s \"$crash_file\" ]; then\n  echo \"Previous crash detected: $(cat \"$crash_file\")\" >&2\n  rm -f \"$crash_file\"\n  echo \"Refreshing startup state.\"\n  sync 2>/dev/null || true\nfi\n\nrun_server() {\n  for script in start.sh run.sh launch.sh launcher.sh; do\n    if [ -f \"$script\" ]; then\n      chmod +x \"$script\"\n      export JAVA_TOOL_OPTIONS=\"-Xms$memory -Xmx$memory $(<\"$profile\")\"\n      bash \"$script\"\n      return $?\n    fi\n  done\n\n  if [ -f \"${SERVER_JARFILE:-server.jar}\" ]; then\n    java -Xms\"$memory\" -Xmx\"$memory\" $(<\"$profile\") -jar \"${SERVER_JARFILE:-server.jar}\" nogui\n    return $?\n  fi\n\n  echo \"No supported server entrypoint found. Expected start.sh, run.sh, launch.sh, launcher.sh, or ${SERVER_JARFILE:-server.jar}.\" >&2\n  return 127\n}\n\nif run_server; then\n  status=0\nelse\n  status=$?\nfi\n\ncase \"$status\" in\n  0|130|143)\n    rm -f \"$crash_file\"\n    exit \"$status\"\n    ;;\nesac\n\nprintf 'exit=%s time=%s\\n' \"$status\" \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\" > \"$crash_file\"\necho \"Server crashed with status $status; refreshing state and retrying once.\" >&2\nsleep 3\nsync 2>/dev/null || true\n\nif run_server; then\n  retry_status=0\nelse\n  retry_status=$?\nfi\n\nif [ \"$retry_status\" -eq 0 ] || [ \"$retry_status\" -eq 130 ] || [ \"$retry_status\" -eq 143 ]; then\n  rm -f \"$crash_file\"\nfi\nexit \"$retry_status\"\nPELICAN_LAUNCH\nchmod +x .pelican-launch.sh",
       "container": "ghcr.io/pelican-eggs/installers:debian",
       "entrypoint": "bash"
     }
@@ -103,6 +105,48 @@
         "required",
         "string",
         "in:true,false"
+      ],
+      "sort": null
+    },
+    {
+      "name": "Run Local Loader Installer",
+      "description": "Runs an installer JAR included in the modpack during reinstall.",
+      "env_variable": "RUN_LOADER_INSTALLER",
+      "default_value": "true",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": [
+        "required",
+        "string",
+        "in:true,false"
+      ],
+      "sort": null
+    },
+    {
+      "name": "Loader Installer Jar",
+      "description": "Path to the bundled installer JAR, or auto to discover one.",
+      "env_variable": "LOADER_INSTALLER_JAR",
+      "default_value": "auto",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": [
+        "required",
+        "string",
+        "max:255"
+      ],
+      "sort": null
+    },
+    {
+      "name": "Loader Installer Arguments",
+      "description": "Arguments passed to the bundled installer JAR.",
+      "env_variable": "LOADER_INSTALLER_ARGS",
+      "default_value": "--installServer",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": [
+        "required",
+        "string",
+        "max:512"
       ],
       "sort": null
     }

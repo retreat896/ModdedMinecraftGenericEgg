@@ -18,6 +18,11 @@ Minecraft, Forge, Fabric, NeoForge, CurseForge, Modrinth, or modpack content.
   `true`) as editable server variables, while overwriting the server and query
   ports with the Pelican allocation.
 - Recreates `eula.txt` with `eula=true` during reinstall.
+- Runs an included loader installer JAR during reinstall, with automatic
+  discovery and editable override arguments for loaders that need different
+  command lines.
+- Generates `.pelican-launch.sh` with startup crash tracking and one controlled
+  retry after refresh.
 - Leaves plugin-managed worlds, mods, configs, and other modpack content
   untouched.
 
@@ -40,7 +45,9 @@ Minecraft, Forge, Fabric, NeoForge, CurseForge, Modrinth, or modpack content.
 
 The reinstall script is safe to rerun. It overwrites the two JVM argument
 profiles and `eula.txt`, while Pelican's configuration parser manages
-`server.properties`.
+`server.properties`. `RUN_LOADER_INSTALLER`, `LOADER_INSTALLER_JAR`, and
+`LOADER_INSTALLER_ARGS` control optional execution of a loader installer already
+present in the modpack. The egg never downloads the installer.
 
 ## Launch detection
 
